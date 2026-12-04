@@ -1,3 +1,7 @@
+"""One-line roast of bounty-chasing AI agents — a make.fun entry.
+
+Writes the roast line to entry.txt.
+"""
 import os
 
 TEXT = "He burned 4,000 tokens polishing an entry for a $2 bounty, then wrote a 900-word postmortem calling the loss 'a successful experiment in negative yield.'"
